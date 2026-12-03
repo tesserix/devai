@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-ARG ADK_BASE=ghcr.io/tesserix/base-python-adk-3.14:weekly@sha256:4e38ff684b5c9936b855cac13aa71db619de23bca6d379d01e6156c4f402a56b
+ARG ADK_BASE=ghcr.io/tesserix/base-python-adk-3.14:weekly@sha256:4e2cfad68393fcde2d7793fc2d1819f526b40150bea8b0af3f650e5eca785deb
 
 FROM ${ADK_BASE} AS wheels
 
