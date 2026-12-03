@@ -32,10 +32,10 @@ def test_application_dependencies_preserve_the_adk_base_constraints() -> None:
     dependencies = set(project["project"]["dependencies"])
 
     assert {
-        "google-genai==2.20.0",
-        "opentelemetry-api==1.42.1",
-        "opentelemetry-sdk==1.42.1",
-        "opentelemetry-exporter-otlp-proto-http==1.42.1",
+        "google-genai==2.34.0",
+        "opentelemetry-api==1.45.2",
+        "opentelemetry-sdk==1.45.2",
+        "opentelemetry-exporter-otlp-proto-http==1.45.2",
     } <= dependencies
 
 
