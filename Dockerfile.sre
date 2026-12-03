@@ -25,7 +25,7 @@ RUN apt-get update \
 RUN --mount=type=bind,from=wheels,source=/wheels,target=/wheels,ro \
     python -m pip install --no-cache-dir --no-index --find-links=/wheels devai \
     && python -m pip check \
-    && python -c "import importlib.metadata as m; assert m.version('tesserix-adk') == '0.54.0'"
+    && python -c "import importlib.metadata as m; assert m.version('tesserix-adk') == '0.54.1'"
 
 COPY --from=wheels /usr/local/bin/kubectl /usr/local/bin/kubectl
 

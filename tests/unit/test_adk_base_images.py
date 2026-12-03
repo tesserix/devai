@@ -5,8 +5,8 @@ ADK_BASE = (
     "ghcr.io/tesserix/base-python-adk-3.14:weekly@"
     "sha256:4e2cfad68393fcde2d7793fc2d1819f526b40150bea8b0af3f650e5eca785deb"
 )
-ADK_VERSION = "0.54.0"
-ADK_RELEASE_COMMIT = "07f37da3a38cafbe978d296a2954ab543ee22ce9"
+ADK_VERSION = "0.54.1"
+ADK_RELEASE_COMMIT = "508b538acfb009ce46c8ba2b7e5c6110eb94df41"
 
 
 def test_agent_images_use_the_verified_adk_base() -> None:

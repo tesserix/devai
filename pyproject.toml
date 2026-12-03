@@ -101,7 +101,7 @@ docs = [
 ]
 # The agent runtime is pinned to the commit behind the reviewed GitHub Release.
 kit = [
-    "tesserix-adk @ git+https://github.com/tesserix/agent-development-kit@07f37da3a38cafbe978d296a2954ab543ee22ce9",
+    "tesserix-adk @ git+https://github.com/tesserix/agent-development-kit@508b538acfb009ce46c8ba2b7e5c6110eb94df41",
 ]
 dev = [
     "pytest>=9.1.1",
