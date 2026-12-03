@@ -28,6 +28,7 @@
     "typescript": "^6.0.3"
   },
   "overrides": {
-    "postcss": "$postcss"
+    "postcss": "$postcss",
+    "@grpc/grpc-js": "^1.13.6"
   }
 }
