@@ -24,13 +24,13 @@ dependencies = [
     "keyring>=25.6.0",
     "jsonschema>=4.26.0",
     "structlog>=26.1.0",
-    "opentelemetry-api==1.42.1",
-    "opentelemetry-sdk==1.42.1",
+    "opentelemetry-api==1.45.2",
+    "opentelemetry-sdk==1.45.2",
     # OTLP/HTTP exporter — backs the telemetry adapter family
     # (adapters/telemetry/otel.py) when DEVAI_TELEMETRY_PROVIDER=otel. Shipped
     # in the image so turning telemetry on is one env var, no custom build. The
     # adapter lazy-imports it and degrades to Noop if it's ever absent.
-    "opentelemetry-exporter-otlp-proto-http==1.42.1",
+    "opentelemetry-exporter-otlp-proto-http==1.45.2",
     "python-ulid>=4.0.1",
     "rich>=15.0.0",
     "playwright>=1.49.0",
@@ -41,7 +41,7 @@ dependencies = [
     # Groq (fallback)
     "groq>=0.12.0",
     # Google Gemini
-    "google-genai==2.20.0",
+    "google-genai==2.34.0",
     # GCP monitoring and management (exact pins to avoid resolution-too-deep)
     "google-cloud-monitoring==2.31.0",
     "google-cloud-logging==3.16.2",
@@ -52,7 +52,7 @@ dependencies = [
     "grpcio==1.83.0",
     "grpcio-status==1.83.0",
     "proto-plus==1.27.2",
-    "protobuf==6.33.5",
+    "protobuf==7.36.0",
     "googleapis-common-protos==1.75.1",
     # LangGraph / LangChain / LangSmith
     "langgraph>=0.2",
@@ -74,7 +74,7 @@ dependencies = [
     # (MCPServer, Streamable HTTP) exposes DevAI at /mcp; slack_sdk backs the
     # Slack Events API channel. Both are imported lazily inside their channels,
     # so a deployment with those channels disabled never loads them.
-    "mcp>=2.1.1,<3",
+    "mcp>=2.2.0,<3",
     "httpx2>=2.5,<3",
     "slack-sdk>=3.43.0,<4",
     # Secrets adapter family (src/devai/adapters/secrets/gcp_sm.py). Auto-
@@ -95,20 +95,20 @@ dependencies = [
 
 [project.optional-dependencies]
 docs = [
-    "pypdf>=6.16.1",
+    "pypdf>=6.21.4",
     "pdfplumber>=0.11.9",
     "pyyaml>=6.0.3",
 ]
 # The agent runtime is pinned to the commit behind the reviewed GitHub Release.
 kit = [
-    "tesserix-adk @ git+https://github.com/tesserix/agent-development-kit@07f37da3a38cafbe978d296a2954ab543ee22ce9",
+    "tesserix-adk @ git+https://github.com/tesserix/agent-development-kit@508b538acfb009ce46c8ba2b7e5c6110eb94df41",
 ]
 dev = [
     "pytest>=9.1.1",
     "pytest-asyncio>=1.4.0",
     "ruff==0.15.19",
     "mypy>=2.3.1",
-    "types-jsonschema>=4.26.0.20250822",
+    "types-jsonschema>=4.26.0.20260518",
     "pytest-cov>=6.0.0",
     "respx>=0.23.1",
     "fakeredis>=2.26.0",

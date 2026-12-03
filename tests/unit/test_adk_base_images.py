@@ -3,10 +3,10 @@ from pathlib import Path
 
 ADK_BASE = (
     "ghcr.io/tesserix/base-python-adk-3.14:weekly@"
-    "sha256:4e38ff684b5c9936b855cac13aa71db619de23bca6d379d01e6156c4f402a56b"
+    "sha256:4e2cfad68393fcde2d7793fc2d1819f526b40150bea8b0af3f650e5eca785deb"
 )
-ADK_VERSION = "0.54.0"
-ADK_RELEASE_COMMIT = "07f37da3a38cafbe978d296a2954ab543ee22ce9"
+ADK_VERSION = "0.54.1"
+ADK_RELEASE_COMMIT = "508b538acfb009ce46c8ba2b7e5c6110eb94df41"
 
 
 def test_agent_images_use_the_verified_adk_base() -> None:
@@ -32,10 +32,10 @@ def test_application_dependencies_preserve_the_adk_base_constraints() -> None:
     dependencies = set(project["project"]["dependencies"])
 
     assert {
-        "google-genai==2.20.0",
-        "opentelemetry-api==1.42.1",
-        "opentelemetry-sdk==1.42.1",
-        "opentelemetry-exporter-otlp-proto-http==1.42.1",
+        "google-genai==2.34.0",
+        "opentelemetry-api==1.45.2",
+        "opentelemetry-sdk==1.45.2",
+        "opentelemetry-exporter-otlp-proto-http==1.45.2",
     } <= dependencies
 
 
