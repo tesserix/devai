@@ -3,10 +3,10 @@ from pathlib import Path
 
 ADK_BASE = (
     "ghcr.io/tesserix/base-python-adk-3.14:weekly@"
-    "sha256:4e2cfad68393fcde2d7793fc2d1819f526b40150bea8b0af3f650e5eca785deb"
+    "sha256:e568af865b7213021532c1ed03f9ffc49a83ff5668e9d38a6f5f851cd96d6f6f"
 )
-ADK_VERSION = "0.54.1"
-ADK_RELEASE_COMMIT = "508b538acfb009ce46c8ba2b7e5c6110eb94df41"
+ADK_VERSION = "0.54.2"
+ADK_RELEASE_COMMIT = "7a2794f026b322a2611b47b5fed5d9733be8a72a"
 
 
 def test_agent_images_use_the_verified_adk_base() -> None:
